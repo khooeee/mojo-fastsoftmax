@@ -1,0 +1,7 @@
+[project]
+name = "mojo-softmax"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "mojo>=0.26.2.0",
+]
